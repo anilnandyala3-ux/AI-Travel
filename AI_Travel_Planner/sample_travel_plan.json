@@ -1,0 +1,355 @@
+{
+  "created_at": "2026-12-09T05:13:26.242338+00:00",
+  "request": {
+    "starting_location": "Mumbai",
+    "destination_preference": "Jaipur",
+    "budget_inr": 80000.0,
+    "duration_days": 3,
+    "travelers": 2,
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-26",
+    "travel_type": "Friends",
+    "preferred_transport": "Train",
+    "accommodation_preference": "Standard",
+    "travel_preferences": [
+      "Culture & history",
+      "Food"
+    ]
+  },
+  "destination": {
+    "primary_destination": "Jaipur",
+    "region_or_country": "India",
+    "summary": "A flexible friends break in Jaipur.",
+    "climate_and_best_time": "Check seasonal conditions and local advisories for your dates.",
+    "distance_note": "Local distances and transfer times depend on the exact starting point.",
+    "why_it_fits": "The plan can be tailored to your travel style and stated interests: Culture & history, Food.",
+    "attractions": [
+      {
+        "name": "Amber Fort",
+        "category": "Historic site",
+        "description": "Hilltop fort complex; allow time for the ramparts.",
+        "estimated_visit_hours": 3.0,
+        "estimated_entry_fee_inr": 100.0,
+        "best_time_of_day": "Morning"
+      },
+      {
+        "name": "Hawa Mahal",
+        "category": "Architecture",
+        "description": "Iconic pink sandstone facade in the old city.",
+        "estimated_visit_hours": 1.5,
+        "estimated_entry_fee_inr": 50.0,
+        "best_time_of_day": "Afternoon"
+      },
+      {
+        "name": "City Palace",
+        "category": "Museum",
+        "description": "Palace courtyards, galleries, and royal collections.",
+        "estimated_visit_hours": 2.5,
+        "estimated_entry_fee_inr": 200.0,
+        "best_time_of_day": "Morning"
+      },
+      {
+        "name": "Jantar Mantar",
+        "category": "Heritage",
+        "description": "Historic astronomical instruments near the palace.",
+        "estimated_visit_hours": 1.5,
+        "estimated_entry_fee_inr": 50.0,
+        "best_time_of_day": "Afternoon"
+      },
+      {
+        "name": "Johari Bazaar",
+        "category": "Market",
+        "description": "Browse traditional crafts and local street food.",
+        "estimated_visit_hours": 2.0,
+        "estimated_entry_fee_inr": 0.0,
+        "best_time_of_day": "Morning"
+      }
+    ],
+    "recommended_activities": [
+      "Explore a local neighborhood at a relaxed pace.",
+      "Try regional food at well-reviewed local businesses.",
+      "Leave a flexible block for weather and unplanned discoveries."
+    ],
+    "alternative_destinations": [],
+    "travel_tips": [
+      "Confirm opening hours, entry rules, and local transport before departure.",
+      "Carry water and allow extra time for traffic and queues."
+    ]
+  },
+  "hotels": {
+    "destination": "Jaipur",
+    "source": "demo",
+    "retrieved_at": null,
+    "listings_verified": false,
+    "availability_checked": false,
+    "prices_verified": false,
+    "disclaimer": "Google Places verifies business listing details only. It does not provide confirmed availability or booking rates here. Every rupee amount shown is a planning estimate, not a live hotel price.",
+    "warning": null,
+    "rooms_assumed": 1,
+    "nights_assumed": 2,
+    "selected_tier": "Standard",
+    "selected_estimated_total_inr": 10000.0,
+    "options": [
+      {
+        "tier": "Budget",
+        "name": "Budget stay in Jaipur (demo example)",
+        "address": "Example option only; no specific property has been verified.",
+        "rating": null,
+        "google_maps_uri": null,
+        "listing_status": "Illustrative demo category",
+        "estimated_nightly_rate_inr": 2000.0,
+        "estimated_total_inr": 4000.0,
+        "rate_label": "Planning estimate only — not a live rate or availability",
+        "price_level_signal": null
+      },
+      {
+        "tier": "Standard",
+        "name": "Standard stay in Jaipur (demo example)",
+        "address": "Example option only; no specific property has been verified.",
+        "rating": null,
+        "google_maps_uri": null,
+        "listing_status": "Illustrative demo category",
+        "estimated_nightly_rate_inr": 5000.0,
+        "estimated_total_inr": 10000.0,
+        "rate_label": "Planning estimate only — not a live rate or availability",
+        "price_level_signal": null
+      },
+      {
+        "tier": "Luxury",
+        "name": "Luxury stay in Jaipur (demo example)",
+        "address": "Example option only; no specific property has been verified.",
+        "rating": null,
+        "google_maps_uri": null,
+        "listing_status": "Illustrative demo category",
+        "estimated_nightly_rate_inr": 12000.0,
+        "estimated_total_inr": 24000.0,
+        "rate_label": "Planning estimate only — not a live rate or availability",
+        "price_level_signal": null
+      }
+    ]
+  },
+  "budget": {
+    "breakdown": {
+      "transportation_inr": 4400.0,
+      "accommodation_inr": 10000.0,
+      "food_inr": 4800.0,
+      "activities_inr": 3000.0,
+      "other_inr": 1800.0
+    },
+    "total_estimated_cost_inr": 24000.0,
+    "user_budget_inr": 80000.0,
+    "remaining_budget_inr": 56000.0,
+    "within_budget": true,
+    "utilization_percent": 30.0,
+    "budget_status_label": "Comfortable Budget",
+    "category_percentages": {
+      "transportation_inr": 18.3,
+      "accommodation_inr": 41.7,
+      "food_inr": 20.0,
+      "activities_inr": 12.5,
+      "other_inr": 7.5
+    },
+    "currency": "INR",
+    "is_estimate_disclaimer": "All figures are planning estimates in INR, not live transport fares, hotel rates, confirmed availability, or guaranteed ticket prices.",
+    "cost_assumptions": [
+      "Transport uses a broad round-trip per-traveler allowance; actual distance and fares vary.",
+      "Accommodation assumes 1 room(s) for 2 night(s) at the selected tier estimate.",
+      "Food, activities, and contingency are per-person daily planning allowances.",
+      "Taxes, seasonal surcharges, and individual booking choices may change totals."
+    ],
+    "money_saving_alternatives": [
+      "Compare bus or train fares and book flexible travel early.",
+      "Choose a lower accommodation tier or a stay with breakfast included.",
+      "Mix free public attractions with paid experiences and set a daily food limit."
+    ],
+    "revision_notes": "The current estimate is within the requested budget."
+  },
+  "itinerary": {
+    "destination": "Jaipur",
+    "duration_days": 3,
+    "overview": "A paced outline with three activity blocks per day and a midday break. Check local opening hours and transit before booking.",
+    "days": [
+      {
+        "day_number": 1,
+        "theme": "2026-12-24 — Amber Fort, Jantar Mantar",
+        "morning": {
+          "time_of_day": "Morning",
+          "time_window": "09:00–12:00",
+          "title": "Amber Fort",
+          "location_name": "Amber Fort",
+          "description": "Hilltop fort complex; allow time for the ramparts.",
+          "duration_hours": 3.0,
+          "estimated_cost_inr": 100.0,
+          "transit_note": "Allow time for local transfers; exact routes are not verified."
+        },
+        "afternoon": {
+          "time_of_day": "Afternoon",
+          "time_window": "13:00–16:30",
+          "title": "Jantar Mantar",
+          "location_name": "Jantar Mantar",
+          "description": "Historic astronomical instruments near the palace.",
+          "duration_hours": 1.5,
+          "estimated_cost_inr": 50.0,
+          "transit_note": "Allow time for local transfers; exact routes are not verified."
+        },
+        "evening": {
+          "time_of_day": "Evening",
+          "time_window": "17:30–19:30",
+          "title": "City Palace",
+          "location_name": "City Palace",
+          "description": "Palace courtyards, galleries, and royal collections.",
+          "duration_hours": 2.5,
+          "estimated_cost_inr": 200.0,
+          "transit_note": "Allow time for local transfers; exact routes are not verified."
+        },
+        "meal_suggestions": [
+          "Choose a well-reviewed local restaurant.",
+          "Keep meal plans flexible around sightseeing and opening times."
+        ],
+        "day_estimated_cost_inr": 350.0
+      },
+      {
+        "day_number": 2,
+        "theme": "2026-12-25 — City Palace, Hawa Mahal",
+        "morning": {
+          "time_of_day": "Morning",
+          "time_window": "09:00–12:00",
+          "title": "City Palace",
+          "location_name": "City Palace",
+          "description": "Palace courtyards, galleries, and royal collections.",
+          "duration_hours": 2.5,
+          "estimated_cost_inr": 200.0,
+          "transit_note": "Allow time for local transfers; exact routes are not verified."
+        },
+        "afternoon": {
+          "time_of_day": "Afternoon",
+          "time_window": "13:00–16:30",
+          "title": "Hawa Mahal",
+          "location_name": "Hawa Mahal",
+          "description": "Iconic pink sandstone facade in the old city.",
+          "duration_hours": 1.5,
+          "estimated_cost_inr": 50.0,
+          "transit_note": "Allow time for local transfers; exact routes are not verified."
+        },
+        "evening": {
+          "time_of_day": "Evening",
+          "time_window": "17:30–19:30",
+          "title": "Jantar Mantar",
+          "location_name": "Jantar Mantar",
+          "description": "Historic astronomical instruments near the palace.",
+          "duration_hours": 1.5,
+          "estimated_cost_inr": 50.0,
+          "transit_note": "Allow time for local transfers; exact routes are not verified."
+        },
+        "meal_suggestions": [
+          "Choose a well-reviewed local restaurant.",
+          "Keep meal plans flexible around sightseeing and opening times."
+        ],
+        "day_estimated_cost_inr": 300.0
+      },
+      {
+        "day_number": 3,
+        "theme": "2026-12-26 — Johari Bazaar, Jantar Mantar",
+        "morning": {
+          "time_of_day": "Morning",
+          "time_window": "09:00–12:00",
+          "title": "Johari Bazaar",
+          "location_name": "Johari Bazaar",
+          "description": "Browse traditional crafts and local street food.",
+          "duration_hours": 2.0,
+          "estimated_cost_inr": 0.0,
+          "transit_note": "Allow time for local transfers; exact routes are not verified."
+        },
+        "afternoon": {
+          "time_of_day": "Afternoon",
+          "time_window": "13:00–16:30",
+          "title": "Jantar Mantar",
+          "location_name": "Jantar Mantar",
+          "description": "Historic astronomical instruments near the palace.",
+          "duration_hours": 1.5,
+          "estimated_cost_inr": 50.0,
+          "transit_note": "Allow time for local transfers; exact routes are not verified."
+        },
+        "evening": {
+          "time_of_day": "Evening",
+          "time_window": "17:30–19:30",
+          "title": "Johari Bazaar",
+          "location_name": "Johari Bazaar",
+          "description": "Browse traditional crafts and local street food.",
+          "duration_hours": 2.0,
+          "estimated_cost_inr": 0.0,
+          "transit_note": "Allow time for local transfers; exact routes are not verified."
+        },
+        "meal_suggestions": [
+          "Choose a well-reviewed local restaurant.",
+          "Keep meal plans flexible around sightseeing and opening times."
+        ],
+        "day_estimated_cost_inr": 50.0
+      }
+    ],
+    "packing_and_logistics_tips": [
+      "Keep travel between distant sights flexible; no route times have been verified.",
+      "Carry water, weather-appropriate clothing, and copies of essential documents."
+    ]
+  },
+  "map_data": {
+    "status": "not_requested",
+    "markers": [],
+    "route": null,
+    "unresolved_locations": []
+  },
+  "agent_logs": [
+    {
+      "agent": "Destination Agent",
+      "status": "complete",
+      "mode": "demo",
+      "detail": "Offline illustrative destination suggestions; verify local details.",
+      "timestamp": "2026-12-09T05:13:26.242338+00:00"
+    },
+    {
+      "agent": "Hotel Agent",
+      "status": "complete",
+      "mode": "demo estimates",
+      "detail": "demo estimates; no live availability or prices are asserted.",
+      "timestamp": "2026-12-09T05:13:26.242338+00:00"
+    },
+    {
+      "agent": "Budget Agent",
+      "status": "complete",
+      "mode": "rules",
+      "detail": "Recalculated totals from expense categories; comfortable budget.",
+      "timestamp": "2026-12-09T05:13:26.242338+00:00"
+    },
+    {
+      "agent": "Itinerary Agent",
+      "status": "complete",
+      "mode": "demo",
+      "detail": "Offline itinerary outline with flexible transit and venue checks.",
+      "timestamp": "2026-12-09T05:13:26.242338+00:00"
+    },
+    {
+      "agent": "Coordinator Agent",
+      "status": "complete",
+      "mode": "rules",
+      "detail": "Reconciled the four specialist outputs, checked itinerary duration, and verified budget math.",
+      "timestamp": "2026-12-09T05:13:26.242338+00:00"
+    }
+  ],
+  "coordinator": {
+    "checks": {
+      "all_four_agents_completed": true,
+      "itinerary_day_count_matches_request": true,
+      "budget_total_recomputed": true,
+      "budget_within_limit": true,
+      "hotel_prices_are_estimates": true,
+      "hotel_availability_claimed": false
+    },
+    "notes": [
+      "The Budget Agent total was recomputed from the expense categories before delivery.",
+      "Hotel listing details and estimated accommodation costs are presented separately.",
+      "No hotel availability or booking price is represented as verified."
+    ],
+    "budget_compatible": true
+  },
+  "mode": "demo"
+}
